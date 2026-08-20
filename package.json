@@ -10,6 +10,7 @@
     "test:contract": "hardhat test",
     "test:ui": "vitest run",
     "compile": "hardhat compile",
+    "wallet:testnet": "node scripts/create-test-wallet.cjs",
     "deploy:testnet": "hardhat run scripts/deploy.cjs --network xlayerTestnet"
   },
   "dependencies": {
