@@ -18,7 +18,7 @@ AI evaluates the work; X Layer makes the reputation portable.
 - GitHub: `ADD_PUBLIC_GITHUB_URL`
 - X handle: `ADD_PROJECT_X_HANDLE`
 - X post: `ADD_PROJECT_X_POST_URL`
-- Testnet contract: `ADD_XLAYER_TESTNET_EXPLORER_URL`
+- Testnet contract: `https://www.okx.com/web3/explorer/xlayer-test/address/0x5264B0718915678F61835a7218247b732ea41448`
 
 ## Suggested X post
 
@@ -51,4 +51,3 @@ Built for X Layer AI Season. Demo: [URL] · Code: [URL]
 - [ ] Project post published from that account and `@XLayerOfficial` tagged
 - [ ] Telegram handle ready
 - [ ] Google submission form sent before 2026-08-21 23:59 UTC
-

@@ -6,6 +6,8 @@ AgentProof X is an AI-native reputation and delivery-attestation layer for agent
 
 Built for **X Layer Build X Series — AI Season 2026**.
 
+**Live testnet registry:** [`0x5264B0718915678F61835a7218247b732ea41448`](https://www.okx.com/web3/explorer/xlayer-test/address/0x5264B0718915678F61835a7218247b732ea41448)
+
 ## Why it matters
 
 Agent marketplaces can escrow payment, but buyers still need to decide whether the work is actually complete. Centralized star ratings are easy to game and trapped inside one platform. AgentProof X turns delivery quality into evidence-grounded, portable onchain reputation.

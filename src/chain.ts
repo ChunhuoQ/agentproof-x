@@ -15,6 +15,8 @@ export const REGISTRY_ABI = [
   "event AttestationCreated(uint256 indexed id, address indexed agent, address indexed evaluator, bytes32 evidenceHash, uint8 score, string verdict, string metadataURI)",
 ];
 
+export const DEFAULT_REGISTRY_ADDRESS = "0x5264B0718915678F61835a7218247b732ea41448";
+
 declare global {
   interface Window {
     ethereum?: {
@@ -51,8 +53,7 @@ export async function publishAttestation(
   evaluation: Evaluation,
   metadataUri = ""
 ) {
-  const address = import.meta.env.VITE_REGISTRY_ADDRESS as string | undefined;
-  if (!address) throw new Error("Registry contract is not configured");
+  const address = (import.meta.env.VITE_REGISTRY_ADDRESS as string | undefined) || DEFAULT_REGISTRY_ADDRESS;
   if (!window.ethereum) throw new Error("Wallet not found");
   await ensureXLayer();
   const provider = new BrowserProvider(window.ethereum);
@@ -61,4 +62,3 @@ export async function publishAttestation(
   const transaction = await contract.attest(agent, evidenceHash, evaluation.score, evaluation.verdict, metadataUri);
   return transaction.wait();
 }
-
